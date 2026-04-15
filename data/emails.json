@@ -1,0 +1,14 @@
+[
+    {
+      "id": "1",
+      "from": "nubank@email.com",
+      "subject": "Fatura do cartão disponível",
+      "body": "Sua fatura de R$ 2.350 vence dia 20."
+    },
+    {
+      "id": "2",
+      "from": "newsletter@tech.com",
+      "subject": "Novidades em IA",
+      "body": "Hoje vamos falar sobre novos modelos de linguagem..."
+    }
+  ]
